@@ -1,0 +1,25 @@
+gateway/stream_consumer.py
+  s_83a2420ef0d95e::t_5332d8506a41eb 34,608-613
+gateway/response_filters.py
+  s_83a2420ef0d95e::t_7979f2d68274e4 251-289
+agent/turn_final_response.py
+  s_83a2420ef0d95e::t_3a614bcf796309 20,82-106,373-376,396
+tests/agent/test_machinery_silence_marker.py
+  s_83a2420ef0d95e::t_cdd4d0b7429925 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b82ad5d5b2f7e689641595fa01b4053830eb1752",
+  "prompts": {},
+  "sessions": {
+    "s_83a2420ef0d95e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec7d4383-0a97-43dc-a39e-64f611f70b6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}

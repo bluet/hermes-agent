@@ -1,0 +1,31 @@
+agent/conversation_loop.py
+  s_83a2420ef0d95e::t_b6ac95e1f3f5f1 1345-1346
+agent/turn_request_assembly.py
+  s_83a2420ef0d95e::t_037ca8c4f480c8 129-130
+agent/prompt_caching.py
+  s_83a2420ef0d95e::t_1df81b5d654cf4 10,17-22,32-35,40-42,46-79
+website/docs/user-guide/configuring-models.md
+  s_83a2420ef0d95e::t_2e37f410151156 264-281
+agent/agent_runtime_helpers.py
+  s_83a2420ef0d95e::t_e7b0a9f1ca5f32 1214
+tests/agent/test_tool_cache_markers_optin.py
+  s_83a2420ef0d95e::t_7f7cfdd2541294 1-208
+agent/moa_loop.py
+  s_83a2420ef0d95e::t_ef9eae0a93df4c 375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "32776496c74cf7210fa2989208290dd95795163d",
+  "prompts": {},
+  "sessions": {
+    "s_83a2420ef0d95e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec7d4383-0a97-43dc-a39e-64f611f70b6a",
+        "model": "claude-mythos-5-2"
+      },
+      "human_author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}
